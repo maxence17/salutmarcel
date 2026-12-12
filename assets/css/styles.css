@@ -271,3 +271,21 @@ em { font-style: italic; color: var(--gold); }
 }
 .nav .btn-small .short { display: none; }
 @media (max-width: 560px) { .nav .btn-small .short { display: inline; } }
+
+/* Lisibilité des phrases du hero au-dessus de la 3D */
+.stage .eyebrow {
+  display: inline-block; color: #7a5a2c; background: rgba(250, 246, 239, .82);
+  padding: 7px 14px; border-radius: 999px; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+}
+.stage .lead {
+  display: inline-block; color: var(--ink); font-weight: 600; line-height: 1.55;
+  background: rgba(250, 246, 239, .84); padding: 14px 22px; border-radius: 18px;
+  backdrop-filter: blur(10px) saturate(1.1); -webkit-backdrop-filter: blur(10px) saturate(1.1);
+  box-shadow: 0 12px 30px -18px rgba(70, 48, 20, .45);
+}
+.stage .display, .stage .display-2 { text-shadow: 0 2px 24px rgba(250, 246, 239, .9), 0 0 2px rgba(250, 246, 239, .8); }
+.stage em { color: #9a7238; }
+@media (max-width: 560px) {
+  .stage .lead { font-size: 16px; padding: 12px 16px; }
+  .stage .eyebrow { font-size: 11px; letter-spacing: .1em; }
+}
