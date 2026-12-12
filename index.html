@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Salut Marcel — Un agent IA sur mesure pour votre garage, votre gîte, votre métier</title>
+  <meta name="description" content="Salut Marcel conçoit des agents IA sur mesure pour les artisans, les garages et les gîtes. Votre Marcel répond, relance, planifie et prépare vos devis. Vous validez, il s'occupe du reste.">
+  <link rel="canonical" href="https://salutmarcel.fr/">
+  <meta name="theme-color" content="#f3ece1">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Salut Marcel — Un Marcel au quotidien pour automatiser votre business">
+  <meta property="og:description" content="Des agents IA sur mesure pour les artisans, les garages et les gîtes.">
+  <meta property="og:url" content="https://salutmarcel.fr/">
+  <meta property="og:image" content="https://salutmarcel.fr/assets/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon-48.png" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Salut Marcel",
+    "url": "https://salutmarcel.fr/",
+    "description": "Agents IA sur mesure pour les artisans, les garages et les gîtes.",
+    "areaServed": "FR",
+    "parentOrganization": { "@type": "Organization", "name": "MBA Porygon" },
+    "email": "contact@salutmarcel.fr"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="/" aria-label="Salut Marcel, accueil">
+      <img class="brand-logo" src="/assets/img/logo-96.png" alt="" width="40" height="40">
+      <span class="brand-word">Salut <em>Marcel</em></span>
+    </a>
+    <nav class="nav-links" aria-label="Navigation principale">
+      <a href="#marcels">Les Marcels</a>
+      <a href="#journee">Une journée</a>
+      <a href="#methode">Méthode</a>
+      <a href="#faq">Questions</a>
+    </nav>
+    <a class="btn btn-small" href="#contact"><span class="long">Rencontrer mon Marcel</span><span class="short">Contact</span></a>
+  </header>
+
+  <!-- HERO : couloir d'arches 3D piloté par le scroll -->
+  <section class="hero" id="hero" aria-label="Présentation">
+    <div class="hero-sticky">
+      <canvas id="scene" aria-hidden="true"></canvas>
+      <div class="hero-fallback" aria-hidden="true"></div>
+      <div class="hero-veil" aria-hidden="true"></div>
+
+      <div class="stages">
+        <div class="stage is-active" data-stage="0">
+          <p class="eyebrow">Agents IA sur mesure · artisans · garages · gîtes</p>
+          <h1 class="display">Salut <em>Marcel.</em></h1>
+          <p class="lead">Un Marcel au quotidien pour automatiser votre business.<br>Il répond, relance, planifie et prépare. Vous, vous faites votre métier.</p>
+          <div class="cta-row">
+            <a class="btn" href="#contact">Rencontrer mon Marcel</a>
+            <a class="btn btn-ghost" href="#marcels">Voir les Marcels</a>
+          </div>
+        </div>
+        <div class="stage" data-stage="1">
+          <p class="eyebrow">Marcel du garage</p>
+          <h2 class="display-2">Les pièces, les devis,<br><em>les clients à rappeler.</em></h2>
+          <p class="lead">Pendant que vous avez les mains dans le moteur, Marcel tient le carnet à jour.</p>
+        </div>
+        <div class="stage" data-stage="2">
+          <p class="eyebrow">Marcel du gîte</p>
+          <h2 class="display-2">Les réservations,<br><em>les voyageurs, le ménage.</em></h2>
+          <p class="lead">Messages d'arrivée, planning des chambres, rappels : tout est prêt avant que vous y pensiez.</p>
+        </div>
+        <div class="stage" data-stage="3">
+          <p class="eyebrow">Marcel de l'artisan</p>
+          <h2 class="display-2">Les chantiers,<br><em>les relances, la paperasse.</em></h2>
+          <p class="lead">Devis en brouillon, factures à suivre, fournisseurs à relancer. Le soir, c'est fait.</p>
+        </div>
+        <div class="stage" data-stage="4">
+          <p class="eyebrow">Et vous ?</p>
+          <h2 class="display-2">Chaque métier<br><em>mérite son Marcel.</em></h2>
+          <div class="cta-row"><a class="btn" href="#contact">Parlons de votre activité</a></div>
+        </div>
+      </div>
+
+      <div class="progress" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="scroll-hint" aria-hidden="true">Défilez pour entrer</div>
+    </div>
+  </section>
+
+  <main id="contenu">
+
+    <!-- LES MARCELS -->
+    <section class="section" id="marcels">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">Les Marcels</p>
+          <h2 class="h2">Un agent formé à <em>votre</em> métier,<br>pas un robot généraliste.</h2>
+          <p class="sub">Chaque Marcel est construit sur mesure : votre vocabulaire, vos clients, vos outils, vos habitudes. On commence par trois métiers que l'on connaît bien.</p>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal" data-tilt>
+            <div class="card-visual">
+              <picture>
+                <source srcset="/assets/img/marcel-garage.webp" type="image/webp">
+                <img src="/assets/img/marcel-garage.jpg" alt="Marcel du garage, en blouson orange, perceuse à la main, avec une fiche véhicule" width="560" height="686" loading="lazy">
+              </picture>
+              <span class="chip chip-float">✓ Pièce commandée</span>
+            </div>
+            <div class="card-body">
+              <p class="card-kicker">Garages &amp; mécanique</p>
+              <h3>Marcel du garage</h3>
+              <ul class="ticks">
+                <li>Suivi des véhicules et des interventions</li>
+                <li>Recherche de pièces et suivi des commandes</li>
+                <li>Devis préparés en brouillon, prêts à valider</li>
+                <li>Relances clients et rappels de rendez-vous</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card reveal" data-tilt>
+            <div class="card-visual">
+              <picture>
+                <source srcset="/assets/img/marcel-gite.webp" type="image/webp">
+                <img src="/assets/img/marcel-gite.jpg" alt="Marcel du gîte, en tailleur bleu, clés et calendrier des réservations en main" width="560" height="686" loading="lazy">
+              </picture>
+              <span class="chip chip-float">✓ Arrivée confirmée</span>
+            </div>
+            <div class="card-body">
+              <p class="card-kicker">Gîtes &amp; chambres d'hôtes</p>
+              <h3>Marcel du gîte</h3>
+              <ul class="ticks">
+                <li>Réponses aux demandes et aux voyageurs</li>
+                <li>Planning des réservations et du ménage</li>
+                <li>Messages d'arrivée et de départ</li>
+                <li>Suivi des paiements et des avis</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card reveal" data-tilt>
+            <div class="card-visual">
+              <picture>
+                <source srcset="/assets/img/marcel-artisan.webp" type="image/webp">
+                <img src="/assets/img/marcel-artisan.jpg" alt="Marcel de l'artisan, casque-micro sur les oreilles, bloc-notes de chantier en main" width="560" height="686" loading="lazy">
+              </picture>
+              <span class="chip chip-float">✓ Client relancé</span>
+            </div>
+            <div class="card-body">
+              <p class="card-kicker">Artisans du bâtiment &amp; services</p>
+              <h3>Marcel de l'artisan</h3>
+              <ul class="ticks">
+                <li>Tri des mails et des demandes de devis</li>
+                <li>Planning des chantiers et des équipes</li>
+                <li>Relances factures et fournisseurs</li>
+                <li>Point du jour : ce qui compte, rien de plus</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- UNE JOURNÉE AVEC MARCEL -->
+    <section class="section section-tint" id="journee">
+      <div class="wrap split">
+        <div class="reveal">
+          <p class="eyebrow">Une journée avec Marcel</p>
+          <h2 class="h2">Il commence avant vous.<br><em>Et ne lâche rien.</em></h2>
+          <ol class="timeline">
+            <li><time>7 h 30</time><p>Marcel a trié la nuit : trois demandes de devis, un fournisseur, une facture.</p></li>
+            <li><time>8 h 00</time><p>Le point du jour arrive : vos priorités, dans l'ordre.</p></li>
+            <li><time>11 h 15</time><p>Un devis est prêt en brouillon. Vous le relisez, vous validez.</p></li>
+            <li><time>15 h 40</time><p>Le client de mardi n'a pas répondu : Marcel prépare la relance.</p></li>
+            <li><time>19 h 00</time><p>Récap de la journée. Demain est déjà organisé.</p></li>
+          </ol>
+        </div>
+
+        <div class="phone reveal" aria-label="Exemple de conversation avec Marcel">
+          <div class="phone-top">
+            <img class="avatar" src="/assets/img/logo-96.png" alt="" width="40" height="40">
+            <div><strong>Marcel</strong><small>en ligne</small></div>
+          </div>
+          <div class="chat" id="chat">
+            <p class="msg me">Salut Marcel, on en est où aujourd'hui ?</p>
+            <p class="msg">Salut ! 3 choses ce matin :<br>• La 2CV de M. Roux : pièce livrée jeudi<br>• Devis Peugeot 404 prêt en brouillon<br>• Mme Garcia attend un rappel</p>
+            <p class="msg me">Envoie-moi le devis, je regarde.</p>
+            <p class="msg">C'est dans vos brouillons. Je n'envoie rien sans votre feu vert. 👍</p>
+            <p class="msg me">Parfait, merci Marcel.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MÉTHODE -->
+    <section class="section" id="methode">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">La méthode</p>
+          <h2 class="h2">Votre Marcel en trois temps.</h2>
+        </header>
+        <div class="steps">
+          <article class="step reveal">
+            <span class="step-n">01</span>
+            <h3>On fait connaissance</h3>
+            <p>On regarde ensemble votre journée type : ce qui vous prend du temps, ce qui vous agace, ce que vous oubliez.</p>
+          </article>
+          <article class="step reveal">
+            <span class="step-n">02</span>
+            <h3>On forme votre Marcel</h3>
+            <p>Il apprend votre métier, vos clients et vos habitudes, et se branche sur les outils que vous utilisez déjà.</p>
+          </article>
+          <article class="step reveal">
+            <span class="step-n">03</span>
+            <h3>Il bosse, vous validez</h3>
+            <p>Marcel prépare, vous décidez. On ajuste ensemble au fil des semaines pour qu'il colle à votre façon de faire.</p>
+          </article>
+        </div>
+
+        <div class="pillars">
+          <div class="pillar reveal">
+            <h3>Rien ne part sans vous</h3>
+            <p>Mails, devis, relances : Marcel prépare des brouillons. C'est vous qui appuyez sur « envoyer ».</p>
+          </div>
+          <div class="pillar reveal">
+            <h3>Dans vos outils</h3>
+            <p>Gmail, Google Sheets, votre agenda : Marcel travaille là où vous travaillez déjà, sans nouveau logiciel à apprendre.</p>
+          </div>
+          <div class="pillar reveal">
+            <h3>Fait pour les pros de terrain</h3>
+            <p>Pas de jargon, pas de tableau de bord compliqué. Vous lui parlez comme à un collègue.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-tint" id="faq">
+      <div class="wrap narrow">
+        <header class="section-head reveal">
+          <p class="eyebrow">Questions</p>
+          <h2 class="h2">Ce qu'on nous demande souvent.</h2>
+        </header>
+        <div class="faq reveal">
+          <details>
+            <summary>Faut-il être à l'aise avec l'informatique ?</summary>
+            <p>Non. On installe tout avec vous, et vous parlez à Marcel avec vos mots, comme à un collègue.</p>
+          </details>
+          <details>
+            <summary>Marcel peut-il envoyer des messages à mes clients tout seul ?</summary>
+            <p>Par défaut, non : il prépare des brouillons et vous validez. C'est vous qui décidez de ce qu'il peut faire seul.</p>
+          </details>
+          <details>
+            <summary>Mon métier n'est ni garage, ni gîte, ni bâtiment. C'est possible ?</summary>
+            <p>Très probablement. Chaque Marcel est conçu sur mesure : écrivez-nous en décrivant votre activité.</p>
+          </details>
+          <details>
+            <summary>Combien ça coûte ?</summary>
+            <p>Cela dépend de ce que Marcel doit faire pour vous. Après un premier échange, on vous envoie une proposition claire.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="wrap narrow center reveal">
+        <picture class="contact-portrait"><source srcset="/assets/img/marcel-portrait-640.webp" type="image/webp"><img src="/assets/img/marcel-portrait-640.jpg" alt="Marcel, casquette orange, sourit dans une arche dorée" width="640" height="640" loading="lazy"></picture>
+        <h2 class="h2">Et si vous aviez<br><em>votre Marcel ?</em></h2>
+        <p class="sub">Racontez-nous votre activité en quelques lignes : ce qui vous prend du temps, les outils que vous utilisez. On revient vers vous par écrit.</p>
+        <a class="btn btn-lg" href="mailto:contact@salutmarcel.fr?subject=Je%20veux%20mon%20Marcel&amp;body=Bonjour%2C%0A%0AMon%20activit%C3%A9%20%3A%0ACe%20qui%20me%20prend%20du%20temps%20%3A%0AMes%20outils%20%3A%0A">Écrire à Marcel</a>
+        <p class="mail">contact@salutmarcel.fr</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-row">
+      <a class="brand" href="/" aria-label="Salut Marcel, accueil">
+        <img class="brand-logo" src="/assets/img/logo-96.png" alt="" width="40" height="40">
+        <span class="brand-word">Salut <em>Marcel</em></span>
+      </a>
+      <p>Salut Marcel est une marque de MBA Porygon.</p>
+      <a href="/mentions-legales.html">Mentions légales</a>
+    </div>
+  </footer>
+
+  <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>
