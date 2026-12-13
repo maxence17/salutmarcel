@@ -382,3 +382,48 @@ async function initScene() {
   loop();
   canvas.classList.add('ready');
 }
+
+/* ---------------- Formulaire de contact ---------------- */
+const form = document.getElementById('contact-form');
+if (form) {
+  const status = form.querySelector('.form-status');
+  const btn = form.querySelector('button[type="submit"]');
+  form.elements.t.value = String(Date.now());
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    status.className = 'form-status';
+    let firstBad = null;
+    for (const name of ['nom', 'email', 'metier', 'message']) {
+      const el = form.elements[name];
+      const bad = !el.value.trim() || (name === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(el.value.trim()));
+      el.setAttribute('aria-invalid', bad ? 'true' : 'false');
+      if (bad && !firstBad) firstBad = el;
+    }
+    if (firstBad) {
+      status.textContent = 'Il manque une information (ou l\'e-mail n\'est pas valide).';
+      status.classList.add('err');
+      firstBad.focus();
+      return;
+    }
+    btn.disabled = true;
+    status.textContent = 'Envoi en cours…';
+    try {
+      const res = await fetch(form.action, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(Object.fromEntries(new FormData(form))),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || !data.ok) throw new Error(data.error || 'Erreur');
+      form.reset();
+      form.elements.t.value = String(Date.now());
+      status.textContent = 'Merci ! Votre message est bien parti, on vous répond très vite par e-mail.';
+      status.classList.add('ok');
+    } catch {
+      status.innerHTML = 'Oups, l\'envoi n\'a pas fonctionné. Écrivez-nous directement à <a href="mailto:contact@salutmarcel.fr">contact@salutmarcel.fr</a>.';
+      status.classList.add('err');
+    } finally {
+      btn.disabled = false;
+    }
+  });
+}

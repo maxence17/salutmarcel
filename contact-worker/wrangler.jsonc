@@ -1,0 +1,16 @@
+{
+  // Reçoit le formulaire de contact de salutmarcel.fr et l'envoie par e-mail.
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "salutmarcel-contact",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "salutmarcel.fr/api/*", "zone_name": "salutmarcel.fr" }
+  ],
+  // Envoi vers une adresse vérifiée dans Email Routing.
+  // L'adresse de destination est un secret Cloudflare (CONTACT_TO), pas dans le code.
+  "send_email": [{ "name": "CONTACT" }],
+  "vars": { "FROM_ADDRESS": "formulaire@salutmarcel.fr" },
+  "observability": { "enabled": true }
+}

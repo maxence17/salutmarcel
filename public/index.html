@@ -3,17 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Salut Marcel — Un agent IA sur mesure pour votre garage, votre gîte, votre métier</title>
-  <meta name="description" content="Salut Marcel conçoit des agents IA sur mesure pour les artisans, les garages et les gîtes. Votre Marcel répond, relance, planifie et prépare vos devis. Vous validez, il s'occupe du reste.">
+  <title>Salut Marcel — Agents IA sur mesure pour artisans, garages et gîtes</title>
+  <meta name="description" content="Salut Marcel conçoit des agents IA sur mesure pour les artisans, les garages et les gîtes : tri des mails, devis en brouillon, relances clients, planning. Vous validez, Marcel s'occupe du reste.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="MBA Porygon">
   <link rel="canonical" href="https://salutmarcel.fr/">
   <meta name="theme-color" content="#f3ece1">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Salut Marcel">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:title" content="Salut Marcel — Un Marcel au quotidien pour automatiser votre business">
   <meta property="og:description" content="Des agents IA sur mesure pour les artisans, les garages et les gîtes.">
   <meta property="og:url" content="https://salutmarcel.fr/">
   <meta property="og:image" content="https://salutmarcel.fr/assets/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Les trois Marcels : garage, gîte et artisan, dans une galerie d'arches crème et or">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Salut Marcel — Agents IA sur mesure pour artisans, garages et gîtes">
+  <meta name="twitter:description" content="Un Marcel au quotidien pour automatiser votre business.">
+  <meta name="twitter:image" content="https://salutmarcel.fr/assets/img/og.jpg">
   <link rel="icon" href="/favicon-48.png" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -22,13 +31,62 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "Salut Marcel",
-    "url": "https://salutmarcel.fr/",
-    "description": "Agents IA sur mesure pour les artisans, les garages et les gîtes.",
-    "areaServed": "FR",
-    "parentOrganization": { "@type": "Organization", "name": "MBA Porygon" },
-    "email": "contact@salutmarcel.fr"
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://salutmarcel.fr/#organisation",
+        "name": "Salut Marcel",
+        "url": "https://salutmarcel.fr/",
+        "logo": "https://salutmarcel.fr/assets/img/logo-256.png",
+        "image": "https://salutmarcel.fr/assets/img/og.jpg",
+        "email": "contact@salutmarcel.fr",
+        "description": "Salut Marcel conçoit des agents d'intelligence artificielle sur mesure pour les artisans, les garages et les gîtes : tri des mails, devis en brouillon, relances, planning.",
+        "parentOrganization": { "@type": "Organization", "name": "MBA Porygon" },
+        "contactPoint": { "@type": "ContactPoint", "contactType": "customer service", "email": "contact@salutmarcel.fr", "availableLanguage": "French" }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://salutmarcel.fr/#site",
+        "url": "https://salutmarcel.fr/",
+        "name": "Salut Marcel",
+        "inLanguage": "fr-FR",
+        "publisher": { "@id": "https://salutmarcel.fr/#organisation" }
+      },
+      {
+        "@type": "Service",
+        "name": "Marcel du garage",
+        "serviceType": "Agent IA pour garage automobile",
+        "provider": { "@id": "https://salutmarcel.fr/#organisation" },
+        "audience": { "@type": "BusinessAudience", "audienceType": "Garages et mécaniciens" },
+        "description": "Agent IA sur mesure pour garages : suivi des véhicules et des interventions, recherche de pièces, devis préparés en brouillon, relances clients et rappels de rendez-vous."
+      },
+      {
+        "@type": "Service",
+        "name": "Marcel du gîte",
+        "serviceType": "Agent IA pour gîte et chambres d'hôtes",
+        "provider": { "@id": "https://salutmarcel.fr/#organisation" },
+        "audience": { "@type": "BusinessAudience", "audienceType": "Gîtes et chambres d'hôtes" },
+        "description": "Agent IA sur mesure pour gîtes : réponses aux voyageurs, planning des réservations et du ménage, messages d'arrivée et de départ, suivi des paiements et des avis."
+      },
+      {
+        "@type": "Service",
+        "name": "Marcel de l'artisan",
+        "serviceType": "Agent IA pour artisan",
+        "provider": { "@id": "https://salutmarcel.fr/#organisation" },
+        "audience": { "@type": "BusinessAudience", "audienceType": "Artisans du bâtiment et des services" },
+        "description": "Agent IA sur mesure pour artisans : tri des mails et des demandes de devis, planning des chantiers, relances factures et fournisseurs, point du jour."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Qu'est-ce qu'un Marcel ?", "acceptedAnswer": { "@type": "Answer", "text": "Un Marcel est un agent d'intelligence artificielle conçu sur mesure pour une petite entreprise. Il trie les mails, prépare les devis en brouillon, relance les clients et organise le planning, dans les outils que vous utilisez déjà. Vous validez, il s'occupe du reste." } },
+          { "@type": "Question", "name": "Faut-il être à l'aise avec l'informatique ?", "acceptedAnswer": { "@type": "Answer", "text": "Non. On installe tout avec vous, et vous parlez à Marcel avec vos mots, comme à un collègue." } },
+          { "@type": "Question", "name": "Marcel peut-il envoyer des messages à mes clients tout seul ?", "acceptedAnswer": { "@type": "Answer", "text": "Par défaut, non : il prépare des brouillons et vous validez. C'est vous qui décidez de ce qu'il peut faire seul." } },
+          { "@type": "Question", "name": "Mon métier n'est ni garage, ni gîte, ni bâtiment. C'est possible ?", "acceptedAnswer": { "@type": "Answer", "text": "Très probablement. Chaque Marcel est conçu sur mesure : écrivez-nous en décrivant votre activité." } },
+          { "@type": "Question", "name": "Combien ça coûte ?", "acceptedAnswer": { "@type": "Answer", "text": "Cela dépend de ce que Marcel doit faire pour vous. Après un premier échange, on vous envoie une proposition claire." } }
+        ]
+      }
+    ]
   }
   </script>
 </head>
@@ -58,8 +116,8 @@
 
       <div class="stages">
         <div class="stage is-active" data-stage="0">
-          <p class="eyebrow">Agents IA sur mesure · artisans · garages · gîtes</p>
-          <h1 class="display">Salut <em>Marcel.</em></h1>
+          <h1 class="eyebrow">Agents IA sur mesure pour artisans, garages et gîtes</h1>
+          <p class="display">Salut <em>Marcel.</em></p>
           <p class="lead">Un Marcel au quotidien pour automatiser votre business.<br>Il répond, relance, planifie et prépare. Vous, vous faites votre métier.</p>
           <div class="cta-row">
             <a class="btn" href="#contact">Rencontrer mon Marcel</a>
@@ -251,6 +309,10 @@
           <h2 class="h2">Ce qu'on nous demande souvent.</h2>
         </header>
         <div class="faq reveal">
+          <details open>
+            <summary>Qu'est-ce qu'un Marcel ?</summary>
+            <p>Un Marcel est un agent d'intelligence artificielle conçu sur mesure pour une petite entreprise. Il trie les mails, prépare les devis en brouillon, relance les clients et organise le planning, dans les outils que vous utilisez déjà. Vous validez, il s'occupe du reste.</p>
+          </details>
           <details>
             <summary>Faut-il être à l'aise avec l'informatique ?</summary>
             <p>Non. On installe tout avec vous, et vous parlez à Marcel avec vos mots, comme à un collègue.</p>
@@ -276,9 +338,38 @@
       <div class="wrap narrow center reveal">
         <picture class="contact-portrait"><source srcset="/assets/img/marcel-portrait-640.webp" type="image/webp"><img src="/assets/img/marcel-portrait-640.jpg" alt="Marcel, casquette orange, sourit dans une arche dorée" width="640" height="640" loading="lazy"></picture>
         <h2 class="h2">Et si vous aviez<br><em>votre Marcel ?</em></h2>
-        <p class="sub">Racontez-nous votre activité en quelques lignes : ce qui vous prend du temps, les outils que vous utilisez. On revient vers vous par écrit.</p>
-        <a class="btn btn-lg" href="mailto:contact@salutmarcel.fr?subject=Je%20veux%20mon%20Marcel&amp;body=Bonjour%2C%0A%0AMon%20activit%C3%A9%20%3A%0ACe%20qui%20me%20prend%20du%20temps%20%3A%0AMes%20outils%20%3A%0A">Écrire à Marcel</a>
-        <p class="mail">contact@salutmarcel.fr</p>
+        <p class="sub">Racontez-nous votre activité en quelques lignes : ce qui vous prend du temps, les outils que vous utilisez. On vous répond par écrit.</p>
+
+        <form class="form" id="contact-form" action="/api/contact" method="post" novalidate>
+          <div class="form-row">
+            <label>Prénom et nom
+              <input name="nom" type="text" autocomplete="name" required maxlength="120">
+            </label>
+            <label>E-mail
+              <input name="email" type="email" autocomplete="email" required maxlength="160">
+            </label>
+          </div>
+          <label>Votre activité
+            <select name="metier" required>
+              <option value="">Choisir…</option>
+              <option>Garage / mécanique</option>
+              <option>Gîte / chambres d'hôtes</option>
+              <option>Artisan du bâtiment</option>
+              <option>Immobilier / location</option>
+              <option>Autre métier</option>
+            </select>
+          </label>
+          <label>Ce que Marcel pourrait faire pour vous
+            <textarea name="message" rows="5" required maxlength="4000" placeholder="Ex. : je passe mes soirées à faire mes devis et à relancer les clients…"></textarea>
+          </label>
+          <label class="hp" aria-hidden="true">Site web <input name="site_web" type="text" tabindex="-1" autocomplete="off"></label>
+          <input type="hidden" name="t" value="">
+          <button class="btn btn-lg" type="submit">Envoyer à Marcel</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+          <p class="form-note">Vos informations servent uniquement à vous répondre. <a href="/mentions-legales.html">En savoir plus</a></p>
+        </form>
+
+        <p class="mail">Vous préférez l'e-mail ? <a href="mailto:contact@salutmarcel.fr">contact@salutmarcel.fr</a></p>
       </div>
     </section>
   </main>

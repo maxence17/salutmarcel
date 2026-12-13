@@ -1,0 +1,23 @@
+# Salut Marcel
+
+> Salut Marcel conçoit des agents d'intelligence artificielle sur mesure pour les petites entreprises : artisans, garages et gîtes. Un « Marcel » trie les mails, prépare les devis en brouillon, relance les clients et organise le planning, dans les outils déjà utilisés (Gmail, Google Sheets, agenda). Rien ne part sans la validation du professionnel. Salut Marcel est une marque de MBA Porygon (France).
+
+## Les Marcels
+
+- Marcel du garage : suivi des véhicules et des interventions, recherche de pièces et suivi des commandes, devis en brouillon, relances clients et rappels de rendez-vous.
+- Marcel du gîte : réponses aux demandes et aux voyageurs, planning des réservations et du ménage, messages d'arrivée et de départ, suivi des paiements et des avis.
+- Marcel de l'artisan : tri des mails et des demandes de devis, planning des chantiers, relances factures et fournisseurs, point du jour.
+- Autres métiers : chaque Marcel est conçu sur mesure.
+
+## Méthode
+
+1. On fait connaissance : analyse de la journée type du professionnel.
+2. On forme son Marcel : métier, clients, habitudes et outils existants.
+3. Marcel prépare, le professionnel valide ; ajustements au fil des semaines.
+
+## Contact
+
+- Site : https://salutmarcel.fr/
+- Formulaire : https://salutmarcel.fr/#contact
+- E-mail : contact@salutmarcel.fr
+- Tarifs : sur proposition après un premier échange.

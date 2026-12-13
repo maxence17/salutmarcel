@@ -289,3 +289,25 @@ em { font-style: italic; color: var(--gold); }
   .stage .lead { font-size: 16px; padding: 12px 16px; }
   .stage .eyebrow { font-size: 11px; letter-spacing: .1em; }
 }
+
+/* Formulaire de contact */
+.form { text-align: left; margin: 40px auto 0; max-width: 640px; display: grid; gap: 16px;
+  background: var(--paper); border: 1px solid rgba(184, 146, 90, .25); border-radius: var(--radius); padding: 28px; box-shadow: var(--shadow); }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.form label { display: grid; gap: 6px; font-size: 14px; font-weight: 700; color: var(--ink); }
+.form input, .form select, .form textarea {
+  font: inherit; font-weight: 500; font-size: 16px; color: var(--ink); width: 100%;
+  background: #fff; border: 1.5px solid rgba(34, 28, 22, .14); border-radius: 12px; padding: 12px 14px;
+  transition: border-color .2s, box-shadow .2s; }
+.form textarea { resize: vertical; min-height: 120px; }
+.form input:focus, .form select:focus, .form textarea:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 4px rgba(184, 146, 90, .18); }
+.form [aria-invalid="true"] { border-color: #c0392b; }
+.form .btn { justify-self: start; margin-top: 4px; }
+.form .btn[disabled] { opacity: .6; cursor: progress; }
+.form-status { margin: 0; font-weight: 700; min-height: 1.2em; }
+.form-status.ok { color: var(--green); }
+.form-status.err { color: #b03a2e; }
+.form-note { margin: 0; font-size: 13px; color: var(--ink-2); }
+.hp { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; overflow: hidden; }
+.contact .mail a { color: var(--ink); font-weight: 700; }
+@media (max-width: 560px) { .form-row { grid-template-columns: 1fr; } .form { padding: 20px; } .form .btn { width: 100%; } }
