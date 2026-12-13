@@ -27,7 +27,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=202612131133">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=202612131947">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -75,6 +75,17 @@
         "provider": { "@id": "https://salutmarcel.fr/#organisation" },
         "audience": { "@type": "BusinessAudience", "audienceType": "Artisans du bâtiment et des services" },
         "description": "Agent IA sur mesure pour artisans : tri des mails et des demandes de devis, planning des chantiers, relances factures et fournisseurs, point du jour."
+      },
+      {
+        "@type": "VideoObject",
+        "name": "Salut Marcel — les Marcels en 10 secondes",
+        "description": "Le Marcel du garage, le Marcel du gîte et le Marcel de l'artisan : des agents IA sur mesure qui préparent, relancent et organisent pour les pros.",
+        "thumbnailUrl": "https://salutmarcel.fr/assets/video/marcels-poster.jpg",
+        "contentUrl": "https://salutmarcel.fr/assets/video/marcels-720.mp4",
+        "uploadDate": "2026-12-13",
+        "duration": "PT10S",
+        "inLanguage": "fr-FR",
+        "publisher": { "@id": "https://salutmarcel.fr/#organisation" }
       },
       {
         "@type": "FAQPage",
@@ -154,6 +165,26 @@
   </section>
 
   <main id="contenu">
+
+    <!-- FILM -->
+    <section class="section film" id="film" aria-labelledby="film-titre">
+      <div class="wrap">
+        <header class="section-head center reveal">
+          <p class="eyebrow">En 10 secondes</p>
+          <h2 class="h2" id="film-titre">Faites connaissance<br><em>avec les Marcels.</em></h2>
+        </header>
+        <div class="film-frame reveal">
+          <video id="film-video" muted loop playsinline preload="none" poster="/assets/video/marcels-poster.webp" width="1280" height="720"
+                 aria-label="Film de présentation : le Marcel du garage, le Marcel du gîte et le Marcel de l'artisan, chacun avec sa tâche validée">
+            <source src="/assets/video/marcels-480.mp4" type="video/mp4" media="(max-width: 760px)">
+            <source src="/assets/video/marcels-720.mp4" type="video/mp4">
+          </video>
+          <button class="film-sound" type="button" aria-pressed="false">
+            <span class="film-sound-icon" aria-hidden="true">🔇</span><span class="film-sound-label">Activer le son</span>
+          </button>
+        </div>
+      </div>
+    </section>
 
     <!-- LES MARCELS -->
     <section class="section" id="marcels">
@@ -415,6 +446,6 @@
     </div>
   </footer>
 
-  <script type="module" src="/assets/js/main.js?v=202612131133"></script>
+  <script type="module" src="/assets/js/main.js?v=202612131947"></script>
 </body>
 </html>

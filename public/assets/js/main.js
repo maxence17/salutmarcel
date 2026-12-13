@@ -437,3 +437,39 @@ if (form) {
     }
   });
 }
+
+/* ---------------- Film de présentation ---------------- */
+const film = document.getElementById('film-video');
+if (film) {
+  const soundBtn = document.querySelector('.film-sound');
+  const icon = soundBtn.querySelector('.film-sound-icon');
+  const label = soundBtn.querySelector('.film-sound-label');
+  let userPaused = false;
+  const setSound = (on) => {
+    film.muted = !on;
+    soundBtn.setAttribute('aria-pressed', String(on));
+    icon.textContent = on ? '🔊' : '🔇';
+    label.textContent = on ? 'Couper le son' : 'Activer le son';
+  };
+  const play = () => { const p = film.play(); if (p) p.catch(() => {}); };
+
+  if (reduceMotion) {
+    // Pas de lecture automatique : la personne lance le film elle-même
+    film.controls = true;
+    film.preload = 'metadata';
+  } else {
+    // Ne charge et ne lit la vidéo que lorsqu'elle est à l'écran
+    new IntersectionObserver((entries) => {
+      const visible = entries[0].isIntersecting;
+      if (visible && !userPaused) { film.preload = 'auto'; play(); }
+      else if (!visible) film.pause();
+    }, { threshold: 0.35 }).observe(film);
+    film.addEventListener('click', () => {
+      if (film.paused) { userPaused = false; play(); } else { userPaused = true; film.pause(); }
+    });
+  }
+  soundBtn.addEventListener('click', () => {
+    setSound(film.muted);
+    if (!film.muted) { film.currentTime = film.currentTime < 0.5 ? 0 : film.currentTime; userPaused = false; play(); }
+  });
+}
