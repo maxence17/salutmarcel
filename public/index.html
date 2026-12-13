@@ -27,7 +27,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=202612131129">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=202612131133">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -351,13 +351,43 @@
           </div>
           <label>Votre activité
             <select name="metier" required>
-              <option value="">Choisir…</option>
-              <option>Garage / mécanique</option>
-              <option>Gîte / chambres d'hôtes</option>
-              <option>Artisan du bâtiment</option>
-              <option>Immobilier / location</option>
-              <option>Autre métier</option>
+            <option value="">Choisir votre métier…</option>
+            <optgroup label="Automobile">
+              <option value="Automobile — Garage mécanique">Garage mécanique</option>
+              <option value="Automobile — Carrosserie">Carrosserie</option>
+              <option value="Automobile — Garage voitures de collection">Garage voitures de collection</option>
+              <option value="Automobile — Mécanicien à domicile">Mécanicien à domicile</option>
+              <option value="Automobile — Moto / deux-roues">Moto / deux-roues</option>
+            </optgroup>
+            <optgroup label="Hébergement & tourisme">
+              <option value="Hébergement & tourisme — Gîte">Gîte</option>
+              <option value="Hébergement & tourisme — Chambres d'hôtes">Chambres d'hôtes</option>
+              <option value="Hébergement & tourisme — Location saisonnière">Location saisonnière</option>
+              <option value="Hébergement & tourisme — Hôtel / camping">Hôtel / camping</option>
+            </optgroup>
+            <optgroup label="Immobilier">
+              <option value="Immobilier — Propriétaire bailleur">Propriétaire bailleur</option>
+              <option value="Immobilier — Gestion locative / agence">Gestion locative / agence</option>
+              <option value="Immobilier — Conciergerie">Conciergerie</option>
+            </optgroup>
+            <optgroup label="Artisans du bâtiment">
+              <option value="Artisans du bâtiment — Plombier / chauffagiste">Plombier / chauffagiste</option>
+              <option value="Artisans du bâtiment — Électricien">Électricien</option>
+              <option value="Artisans du bâtiment — Maçon / gros œuvre">Maçon / gros œuvre</option>
+              <option value="Artisans du bâtiment — Menuisier / charpentier">Menuisier / charpentier</option>
+              <option value="Artisans du bâtiment — Peintre / plaquiste">Peintre / plaquiste</option>
+              <option value="Artisans du bâtiment — Couvreur">Couvreur</option>
+              <option value="Artisans du bâtiment — Multi-services / rénovation">Multi-services / rénovation</option>
+            </optgroup>
+            <optgroup label="Autres activités">
+              <option value="Autres activités — Commerce">Commerce</option>
+              <option value="Autres activités — Services à la personne">Services à la personne</option>
+              <option value="Autres activités — Autre métier">Autre métier</option>
+            </optgroup>
             </select>
+          </label>
+          <label class="metier-autre" hidden>Précisez votre métier
+            <input name="metier_autre" type="text" maxlength="80" placeholder="Ex. : fleuriste, paysagiste, cabinet comptable…">
           </label>
           <label>Ce que Marcel pourrait faire pour vous
             <textarea name="message" rows="5" required maxlength="4000" placeholder="Ex. : je passe mes soirées à faire mes devis et à relancer les clients…"></textarea>
@@ -385,6 +415,6 @@
     </div>
   </footer>
 
-  <script type="module" src="/assets/js/main.js?v=202612131129"></script>
+  <script type="module" src="/assets/js/main.js?v=202612131133"></script>
 </body>
 </html>

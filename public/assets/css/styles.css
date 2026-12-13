@@ -311,3 +311,14 @@ em { font-style: italic; color: var(--gold); }
 .hp { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; overflow: hidden; }
 .contact .mail a { color: var(--ink); font-weight: 700; }
 @media (max-width: 560px) { .form-row { grid-template-columns: 1fr; } .form { padding: 20px; } .form .btn { width: 100%; } }
+
+/* Sélecteur : flèche maison, alignée et cohérente sur tous les navigateurs */
+.form select {
+  -webkit-appearance: none; -moz-appearance: none; appearance: none; cursor: pointer;
+  padding-right: 44px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23221c16' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right 16px center; background-size: 16px;
+}
+.form select:invalid { color: var(--ink-2); }
+.form option, .form optgroup { color: var(--ink); }
+.form .metier-autre[hidden] { display: none; }

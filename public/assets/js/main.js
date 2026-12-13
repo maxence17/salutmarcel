@@ -389,6 +389,13 @@ if (form) {
   const status = form.querySelector('.form-status');
   const btn = form.querySelector('button[type="submit"]');
   form.elements.t.value = String(Date.now());
+  const autre = form.querySelector('.metier-autre');
+  const syncAutre = () => {
+    const on = form.elements.metier.value.endsWith('Autre métier');
+    autre.hidden = !on;
+    form.elements.metier_autre.required = on;
+  };
+  form.elements.metier.addEventListener('change', syncAutre);
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     status.className = 'form-status';
@@ -399,6 +406,8 @@ if (form) {
       el.setAttribute('aria-invalid', bad ? 'true' : 'false');
       if (bad && !firstBad) firstBad = el;
     }
+    const ma = form.elements.metier_autre;
+    if (ma.required && !ma.value.trim() && !firstBad) { ma.setAttribute('aria-invalid', 'true'); firstBad = ma; }
     if (firstBad) {
       status.textContent = 'Il manque une information (ou l\'e-mail n\'est pas valide).';
       status.classList.add('err');
@@ -416,6 +425,7 @@ if (form) {
       const data = await res.json().catch(() => ({}));
       if (!res.ok || !data.ok) throw new Error(data.error || 'Erreur');
       form.reset();
+      syncAutre();
       form.elements.t.value = String(Date.now());
       status.textContent = 'Merci ! Votre message est bien parti, on vous répond très vite par e-mail.';
       status.classList.add('ok');

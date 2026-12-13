@@ -1,11 +1,28 @@
 // Salut Marcel — réception du formulaire de contact (sans cookie, sans service tiers)
 
 const METIERS = new Set([
-  'Garage / mécanique',
-  "Gîte / chambres d'hôtes",
-  'Artisan du bâtiment',
-  'Immobilier / location',
-  'Autre métier',
+  'Automobile — Garage mécanique',
+  'Automobile — Carrosserie',
+  'Automobile — Garage voitures de collection',
+  'Automobile — Mécanicien à domicile',
+  'Automobile — Moto / deux-roues',
+  'Hébergement & tourisme — Gîte',
+  "Hébergement & tourisme — Chambres d'hôtes",
+  'Hébergement & tourisme — Location saisonnière',
+  'Hébergement & tourisme — Hôtel / camping',
+  'Immobilier — Propriétaire bailleur',
+  'Immobilier — Gestion locative / agence',
+  'Immobilier — Conciergerie',
+  'Artisans du bâtiment — Plombier / chauffagiste',
+  'Artisans du bâtiment — Électricien',
+  'Artisans du bâtiment — Maçon / gros œuvre',
+  'Artisans du bâtiment — Menuisier / charpentier',
+  'Artisans du bâtiment — Peintre / plaquiste',
+  'Artisans du bâtiment — Couvreur',
+  'Artisans du bâtiment — Multi-services / rénovation',
+  'Autres activités — Commerce',
+  'Autres activités — Services à la personne',
+  'Autres activités — Autre métier',
 ]);
 const EMAIL_RE = /^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>"]{2,}$/;
 
@@ -59,6 +76,7 @@ export default {
     const nom = clean(f.nom, 120).replace(/\n/g, ' ');
     const email = clean(f.email, 160).replace(/\n/g, '');
     const metier = clean(f.metier, 60);
+    const metierAutre = clean(f.metier_autre, 80).replace(/\n/g, ' ');
     const message = clean(f.message, 4000);
     if (!nom || !EMAIL_RE.test(email) || !METIERS.has(metier) || message.length < 5) {
       return reply(request, 422, { ok: false, error: 'invalid' });
@@ -70,7 +88,7 @@ export default {
       '',
       `Nom : ${nom}`,
       `E-mail : ${email}`,
-      `Activité : ${metier}`,
+      `Activité : ${metier}${metierAutre ? ` (${metierAutre})` : ''}`,
       '',
       'Message :',
       message,
@@ -84,7 +102,7 @@ export default {
         to: env.CONTACT_TO,
         from: { email: env.FROM_ADDRESS, name: 'Salut Marcel — site' },
         replyTo: { email, name: nom },
-        subject: `Nouveau contact Salut Marcel — ${metier} — ${nom}`,
+        subject: `Nouveau contact Salut Marcel — ${metierAutre || metier.split(' — ').pop()} — ${nom}`,
         text,
       });
     } catch (err) {
